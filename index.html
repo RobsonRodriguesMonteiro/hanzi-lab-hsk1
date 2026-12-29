@@ -506,6 +506,7 @@
 }
     </style>
 
+<style id="hsk1-folder-scroll">#view-folder{overflow-y:auto;align-items:flex-start;padding-top:24px;padding-bottom:24px;}</style>
 </head>
 <body>
     <!-- HOME -->
@@ -7343,7 +7344,7 @@
     function appToast(msg){ let t=document.getElementById('appToast'); if(!t){ t=document.createElement('div'); t.id='appToast'; t.className='app-toast'; document.body.appendChild(t); } t.textContent=msg; t.classList.add('show'); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove('show'),2600); }
     // ================= ESTADO + INIT RESILIENTE (corrige carregamento no GitHub) =================
     let currentLesson=1, filteredDB=[], currentMode='practice', currentItemIndex=0, activeCharStr='', hanziWriterInstance=null, isDesktopSidebarOpen=true, _appReady=false;
-    var BUILD_ID='2026-12-29 · r2 (lições 1-15) · HSK 1';
+    var BUILD_ID='2026-12-29 · r3 (lições 1-15 · scroll) · HSK 1';
     function safeInit(){
         if(_appReady) return;
         try{ console.log('%cHanzi Lab — build '+BUILD_ID,'color:#0066cc;font-weight:bold'); }catch(e){}
